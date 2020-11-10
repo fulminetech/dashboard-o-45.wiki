@@ -13,7 +13,7 @@
 
 1. Monitor `[ LIVE ]`
   * Machine Performance
-2. Control [ Version 3 ]
+2. Control `[ LIVE ]`
   * Schedule Machine Operations
   * Control peripherals
 3. Log [ Version 3 ]
